@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#020d18">
+  <title>Sorteo | Academia de Informática</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <div class="banner-container">
+      <img
+        src="https://drive.google.com/thumbnail?id=1OCqhdscXif0OwJRtsm6TwSK6k13EGmAH&sz=w2000"
+        alt="Academia de Informática - Una computadora desde cero"
+        class="banner-image">
+    </div>
+
+    <section class="card">
+      <div id="formulario">
+        <h1>🎁 SORTEO PC COMPLETA Y LICENCIAS</h1>
+        <p class="intro">Completá tus datos para participar del sorteo. ¡Mucha suerte!</p>
+
+        <form id="formSorteo">
+          <label for="nombre">Nombre y Apellido *</label>
+          <input type="text" id="nombre" name="nombre" required maxlength="150"
+                 autocomplete="name" placeholder="Tu nombre completo">
+
+          <label for="telefono">Teléfono *</label>
+          <input type="tel" id="telefono" name="telefono" required maxlength="30"
+                 autocomplete="tel" placeholder="Tu número de teléfono">
+
+          <label for="resena">Dejame una reseña del Desafío</label>
+          <textarea id="resena" name="resena" maxlength="1000"
+                    placeholder="Contanos qué te pareció..."></textarea>
+
+          <button type="submit" id="btnEnviar">PARTICIPAR DEL SORTEO</button>
+          <div id="error" class="error" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div id="resultado" class="result" aria-live="polite">
+        <div class="success-icon">✓</div>
+        <div class="confirmed-label">INSCRIPCIÓN CONFIRMADA</div>
+        <h2>¡Ya estás participando!</h2>
+        <p>Tu participación fue registrada correctamente.</p>
+        <div class="number-label">TU NÚMERO DE PARTICIPANTE</div>
+        <div class="number-box"><div class="number" id="numero"></div></div>
+        <button type="button" class="copy-number" id="btnCopiar">COPIAR MI NÚMERO</button>
+        <div class="notice">Guardá tu número de participante. Lo vas a necesitar para identificarte el día del sorteo.</div>
+      </div>
+
+      <div id="sorteoCerrado" class="closed" hidden>
+        <div class="closed-icon">🔒</div>
+        <h2>¡Sorteo cerrado!</h2>
+        <h3>Inscripciones finalizadas</h3>
+        <p>Gracias por participar del sorteo de Academia de Informática.</p>
+        <p>Ya no se reciben nuevas participaciones.</p>
+      </div>
+    </section>
+
+    <footer class="footer"><span>ACADEMIA DE INFORMÁTICA</span> · Mucha suerte!</footer>
+  </main>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
