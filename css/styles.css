@@ -138,3 +138,27 @@ button:disabled { opacity: .6; cursor: wait; transform: none; }
   .number-box { max-width: 300px; }
   .notice { padding: 14px; }
 }
+
+.btn-vivo {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin: 20px auto 0;
+  padding: 15px 20px;
+  background: #087ec5;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: .5px;
+  border-radius: 10px;
+  transition: all .2s ease;
+  box-shadow: 0 4px 15px rgba(8, 126, 197, .25);
+}
+
+.btn-vivo:hover {
+  background: #05649e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(8, 126, 197, .35);
+}
