@@ -145,7 +145,7 @@ button:disabled { opacity: .6; cursor: wait; transform: none; }
   max-width: 320px;
   margin: 20px auto 0;
   padding: 15px 20px;
-  background: #087ec5;
+  background: #FF0000;
   color: #ffffff;
   text-align: center;
   text-decoration: none;
@@ -154,9 +154,14 @@ button:disabled { opacity: .6; cursor: wait; transform: none; }
   letter-spacing: .5px;
   border-radius: 10px;
   transition: all .2s ease;
-  box-shadow: 0 4px 15px rgba(8, 126, 197, .25);
+  box-shadow: 0 4px 15px rgba(255, 0, 0, .25);
 }
 
+.btn-vivo:hover {
+  background: #CC0000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 0, 0, .35);
+}
 .btn-vivo:hover {
   background: #05649e;
   transform: translateY(-2px);
